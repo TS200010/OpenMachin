@@ -25,3 +25,33 @@ This file records the copyright notices and conditions stated by the publishers 
 **Third-party Deegam notations (printed page A1-2; PDF page 9):**
 
 > By permission of the copyright owner, ‘The Bookmark’ catalogue uses copyright Deegam notations taken from ‘The Complete Deegam Machin Handbook’ to describe Head types, Value types and settings, Phosphors, Short, inset and notched phosphor bars. These are all prefixed ‘DG’ in this catalogue.
+
+## The Complete Deegam Machin Handbook
+
+**Status:** The original copyright notice on page P-1 has not yet been obtained. The following is a record of published secondary evidence, not a transcription of that page.
+
+Jerwood Philatelics identifies the Deegam reference numbers and notations as copyright material of Deegam Publications (also attributed to Douglas G. A. Myall) and reports that its use is permitted under the terms on page P-1 of the Handbook, in return for acknowledgement of the source and copyright. The precise terms, scope and edition of the notice remain to be verified from the Handbook itself.
+
+Sources:
+- [Jerwood Philatelics — copyright notices](https://www.jerwoodphilatelics.co.uk/index.php?main_page=page_2)
+- [Jerwood Philatelics — Handbook information and acknowledgement](https://www.jerwoodphilatelics.co.uk/index.php?main_page=page_3)
+
+## The Deegam Priced Catalogue of Elizabethan Coil Leaders 1954–1994
+
+**Edition:** Fourth edition, August 1994, Douglas G. A. Myall.
+
+**Copyright imprint (printed page iii):**
+
+> © 1994 D. G. A. Myall
+
+**Copyright notices (printed page iv):** Summary of the publisher's original notice (not a verbatim transcription):
+
+- The publisher claims protection for the catalogue's content, arrangement and coding systems, restricting reproduction, publication, electronic storage, transmission and translation except as specified.
+- Editorial quotations in philatelic periodicals are permitted; the author requests a copy of the relevant issue.
+- A general licence for dealers' advertisements and price lists permits use of catalogue identifiers and coding systems subject to four conditions: acknowledgement of origin and copyright in every edition or revision; use of Deegam solely to identify the source (DG is an acceptable abbreviation); no alterations or extensions to the systems without advance written permission; and provision of a free copy of each relevant publication or advertisement to the author by its publication date.
+- Illustrations require written permission. Private collectors may use the identifiers and codes in their collections, exhibition pages, personal electronic collection records and wants lists.
+- The notice also states conditions concerning onward circulation of the catalogue, asserts the author's right to be identified, and identifies Deegam as a registered trade mark.
+
+Source: [Original catalogue, copyright notices on page iv (online reproduction)](https://paperzz.com/doc/8363281/here---deegam-publications).
+
+These are the terms stated for the 1994 coil leaders catalogue. They must not be assumed to be the terms of the Machin Handbook.
