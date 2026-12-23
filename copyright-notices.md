@@ -28,30 +28,28 @@ This file records the copyright notices and conditions stated by the publishers 
 
 ## The Complete Deegam Machin Handbook
 
-**Status:** The original copyright notice on page P-1 has not yet been obtained. The following is a record of published secondary evidence, not a transcription of that page.
+**Edition:** Fifth edition, page P-1 (HB5-161 WT2378).
 
-Jerwood Philatelics identifies the Deegam reference numbers and notations as copyright material of Deegam Publications (also attributed to Douglas G. A. Myall) and reports that its use is permitted under the terms on page P-1 of the Handbook, in return for acknowledgement of the source and copyright. The precise terms, scope and edition of the notice remain to be verified from the Handbook itself.
+**Copyright notices (transcribed from the supplied image):**
 
-Sources:
-- [Jerwood Philatelics — copyright notices](https://www.jerwoodphilatelics.co.uk/index.php?main_page=page_2)
-- [Jerwood Philatelics — Handbook information and acknowledgement](https://www.jerwoodphilatelics.co.uk/index.php?main_page=page_3)
-
-## The Deegam Priced Catalogue of Elizabethan Coil Leaders 1954–1994
-
-**Edition:** Fourth edition, August 1994, Douglas G. A. Myall.
-
-**Copyright imprint (printed page iii):**
-
-> © 1994 D. G. A. Myall
-
-**Copyright notices (printed page iv):** Summary of the publisher's original notice (not a verbatim transcription):
-
-- The publisher claims protection for the catalogue's content, arrangement and coding systems, restricting reproduction, publication, electronic storage, transmission and translation except as specified.
-- Editorial quotations in philatelic periodicals are permitted; the author requests a copy of the relevant issue.
-- A general licence for dealers' advertisements and price lists permits use of catalogue identifiers and coding systems subject to four conditions: acknowledgement of origin and copyright in every edition or revision; use of Deegam solely to identify the source (DG is an acceptable abbreviation); no alterations or extensions to the systems without advance written permission; and provision of a free copy of each relevant publication or advertisement to the author by its publication date.
-- Illustrations require written permission. Private collectors may use the identifiers and codes in their collections, exhibition pages, personal electronic collection records and wants lists.
-- The notice also states conditions concerning onward circulation of the catalogue, asserts the author's right to be identified, and identifies Deegam as a registered trade mark.
-
-Source: [Original catalogue, copyright notices on page iv (online reproduction)](https://paperzz.com/doc/8363281/here---deegam-publications).
-
-These are the terms stated for the 1994 coil leaders catalogue. They must not be assumed to be the terms of the Machin Handbook.
+> The compilation, content, typographical layout, and codification systems used in this Handbook are, except where mentioned, copyright and are fully protected by legislation and international conventions throughout the world. Except as expressly provided below and except for the purposes of review or fair dealing, no part of the content of this Handbook may be either reproduced, published, stored in a retrieval system, or transmitted in any form or by any means (whether electronic, mechanical, photocopying or otherwise) without the written permission of the publisher.
+>
+> *Private use*
+>
+> Every owner of a Handbook bought legitimately from the publisher is granted a royalty-free licence to use the content, including Deegam® reference numbers and notations, for personal and private purposes. This includes use on pages prepared for exhibition. Private collectors who wish to sell stamps on the internet with Deegam descriptions and catalogue numbers, may do so provided that a link is given to the Deegam website, www.deegam.com or reference is made to the Deegam® Machin Handbook. Owners of the Handbook may copy the files to their computer for faster response and may print any part of it for their personal use. This licence is not transferable and does not include a power to grant sublicences. Making any part of the Handbook content available to third parties, whether by copying the Handbook or by sale of it, would be a breach of the licence, making it void; any further use of the copyright material would be unlawful.
+>
+> *Public use*
+>
+> Deegam reference numbers and notations may be used in dealers’ price lists, in auction lists and in other publications for which no charge is made or subscription required, provided that, in each case, the copyright is acknowledged and a complimentary copy is sent to the publisher at the address below. They may also be used on internet sales sites provided that a link is given to the Deegam website, www.deegam.com or reference is made to the Deegam® Machin Handbook. In other circumstances please apply to the publisher for a royalty-free licence.
+>
+> Deegam Publications hereby asserts and gives notice of its rights under section 77 of the Copyright, Designs and Patents Act 1988 to be identified as the publisher.
+>
+> Published by Deegam Publications,
+>
+> Antonsgasse 19/5/6, 2500 Baden, Austria.
+>
+> e-mail: deegampub@gmail.com  website: www.deegam.com
+>
+> ISBN 0 9521047 1 7 and 0 9521047 2 5
+>
+> HB5-161 WT2378
