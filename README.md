@@ -26,7 +26,7 @@ The foundation of Open Machin is an inventory of the physical production objects
 - Booklets
 - Coils
 
-Each of these categories will be progressively subdivided as the sources are researched and documented, including booklet panes within the booklet hierarchy. The exact subdivisions are to be established through research rather than adopted from an existing catalogue.
+The source files are organised first by currency and reign (LSD, DecimalQE and DecimalKC), then by physical source category. The DecimalKC category includes the successor King Charles III definitives. Booklet panes and other production detail belong in the physical-source data model. The workbook organisation is not the source identity or the derived stamp classification; see [Physical source file conventions](Sources/README.md).
 
 The primary records will describe the physical sources themselves: their construction, arrangement, intended production characteristics and, where relevant, the characteristics of stamp positions within them. Observable characteristics are attributes of these sources or their constituent positions, rather than the basis for an externally imposed catalogue classification.
 
@@ -54,7 +54,7 @@ The result may be a single identifiable source, a set of possible sources, or an
 
 Open Machin is not intended to reproduce the Stanley Gibbons or Deegam catalogue structures. It will establish an independent model based on physical sources, production characteristics and observable differences.
 
-Existing catalogues and other research are valuable sources of evidence, particularly for filling gaps and resolving discrepancies. They will not be used as the starting dataset or to determine the structure, identifiers or coverage of Open Machin.
+Existing catalogues and other research are valuable sources of evidence, particularly for filling gaps and resolving discrepancies. They will not be used as the starting dataset or to determine the physical-source data model, identifiers or coverage of Open Machin. Bookmark Catalogue booklet types may guide workbook grouping only, within the project's rights controls.
 
 Catalogue numbers may eventually be associated with physical-source records or derived stamp characteristics in a separate, optional cross-reference layer, subject to verified permissions and rights. Open Machin will use its own independently defined identifiers.
 
@@ -64,13 +64,15 @@ The database is the central deliverable of the project. It should capture the re
 
 Information must be supported by documented evidence, with its provenance recorded. Physical sources must be distinguished from evidence sources: a physical source is the production object or form from which stamps originate; an evidence source is the specimen, publication, archive record or other material used to establish a fact about it.
 
-Record where each fact was first established, subsequent corroboration or correction, and any uncertainty. Retain the originating physical source, relevant position or position class, and derivation rule for each inferred characteristic. Conflicting evidence and gaps in knowledge must remain visible until they can be resolved.
+Maintain a concise free-text provenance field per physical source record, with publication references and attribute-specific details where necessary to identify significant evidence, discrepancies, corrections or uncertainty. Retain the originating physical source, relevant position or position class, and derivation rule for each inferred characteristic. Conflicting evidence and gaps in knowledge must remain visible until they can be resolved.
+
+The integrated physical-source records are maintained as authoritative XLSX files in this repository, with immutable source IDs independent of their file location. Research and reconciliation take place before those records are committed; StampCat deterministically compiles the derived catalogue from them. Original evidence is kept outside the repository, with references in the source records and the shared [reference register](REFERENCES.md). The [source file conventions](Sources/README.md) define the hierarchy and workflow.
 
 The database will provide the foundation for applications that make Machin stamp identification and collecting more accessible.
 
 ## Research strategy
 
-The first research task is to establish the most complete possible inventory of physical sources, beginning with sheets, booklets and coils and developing the hierarchy beneath each of them.
+The first research task is to establish the most complete possible inventory of physical sources, beginning with sheets, booklets and coils and populating the agreed [source hierarchy](Sources/README.md).
 
 Research will proceed in two passes:
 
