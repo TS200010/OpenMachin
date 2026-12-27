@@ -45,7 +45,7 @@ Maintain only one active record for each physical source ID. Changes must be mad
 
 ## Provenance
 
-Each physical source record has a single free-text `Provenance` field. Record concise references to the publications or other evidence used, with edition, page or other locators where useful. The common publication register is [REFERENCES.md](../REFERENCES.md).
+Each physical source record has a single free-text `Provenance` field. Record concise references to the publications or other evidence used, with edition, page or other locators where useful. The common publication register is [references.md](../references.md).
 
 Ordinary provenance is at source-record level. Name individual attributes in the field only where it is necessary to clarify which evidence supports a particular fact, discrepancy, correction or uncertainty. There is no separate provenance table or requirement to annotate every attribute individually.
 

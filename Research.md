@@ -4,7 +4,7 @@ This procedure governs the integration of new research material into the Open Ma
 
 ## 1. Register the research material
 
-- Check [REFERENCES.md](REFERENCES.md) to establish whether the material being reviewed already has a reference.
+- Check [references.md](references.md) to establish whether the material being reviewed already has a reference.
 - Reuse the existing reference where one exists. Otherwise, add an entry with a unique reference ID of the form `Ref-nn` (for example, `Ref-01`) and sufficient bibliographic or identifying information to locate the evidence.
 - Keep original research material, including publications, scans, PDFs and OCR extracts, outside the repository.
 
@@ -53,7 +53,7 @@ Check for an existing issue covering the same conflict before creating a new one
 ## 6. Commit the changes
 
 - Check the updated XLSX files and reference register for compliance with the source-file, source-identity and provenance conventions.
-- Commit the updated XLSX files and `REFERENCES.md`, where changed, to Git.
+- Commit the updated XLSX files and `references.md`, where changed, to Git.
 - Report the files changed, conflicts raised and any research findings deferred or unresolved.
 
 The repository is the authoritative location for the integrated research. StampCat consumes the consolidated physical-source data and does not reconcile conflicting historical evidence.

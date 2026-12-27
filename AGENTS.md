@@ -7,7 +7,7 @@ Follow the source hierarchy, XLSX conventions, source identity rules and provena
 - Integrate new research into the current repository records; do not maintain an alternative authoritative dataset in conversation history or in StampCat.
 - Establish claims using evidence. Do not guess missing facts or present uncertain information as established.
 - Preserve immutable source IDs and existing provenance.
-- Keep original publications, scans, PDFs and OCR extracts outside the repository. Record concise references in the source record and the common [reference register](REFERENCES.md).
+- Keep original publications, scans, PDFs and OCR extracts outside the repository. Record concise references in the source record and the common [reference register](references.md).
 - Do not reproduce existing catalogues, their proprietary numbers, codings, original descriptions or protected material. Follow the project's rights controls before incorporating systematic extracts or publishing data.
 - Limit changes to the research task in hand; do not silently overwrite contradictory evidence or remove records because a publication omits them.
 

@@ -66,7 +66,7 @@ Information must be supported by documented evidence, with its provenance record
 
 Maintain a concise free-text provenance field per physical source record, with publication references and attribute-specific details where necessary to identify significant evidence, discrepancies, corrections or uncertainty. Retain the originating physical source, relevant position or position class, and derivation rule for each inferred characteristic. Conflicting evidence and gaps in knowledge must remain visible until they can be resolved.
 
-The integrated physical-source records are maintained as authoritative XLSX files in this repository, with immutable source IDs independent of their file location. Research and reconciliation take place before those records are committed; StampCat deterministically compiles the derived catalogue from them. Original evidence is kept outside the repository, with references in the source records and the shared [reference register](REFERENCES.md). The [source file conventions](Sources/README.md) define the hierarchy and workflow.
+The integrated physical-source records are maintained as authoritative XLSX files in this repository, with immutable source IDs independent of their file location. Research and reconciliation take place before those records are committed; StampCat deterministically compiles the derived catalogue from them. Original evidence is kept outside the repository, with references in the source records and the shared [reference register](references.md). The [source file conventions](Sources/README.md) define the hierarchy and workflow.
 
 The database will provide the foundation for applications that make Machin stamp identification and collecting more accessible.
 
