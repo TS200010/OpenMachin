@@ -1,0 +1,59 @@
+# Research
+
+This procedure governs the integration of new research material into the Open Machin repository. Follow the project [README](README.md), [physical source file conventions](Sources/README.md), and applicable copyright and database-rights controls throughout.
+
+## 1. Register the research material
+
+- Check [REFERENCES.md](REFERENCES.md) to establish whether the material being reviewed already has a reference.
+- Reuse the existing reference where one exists. Otherwise, add an entry with a unique reference ID of the form `Ref-nn` (for example, `Ref-01`) and sufficient bibliographic or identifying information to locate the evidence.
+- Keep original research material, including publications, scans, PDFs and OCR extracts, outside the repository.
+
+## 2. Identify the relevant XLSX files
+
+- Consult the current physical-source records in the repository before making changes.
+- Identify the relevant XLSX files according to the directory structure and file conventions in [Sources/README.md](Sources/README.md).
+- Create a new XLSX file only where required for the new research and in accordance with the established conventions. Do not create empty workbooks.
+- Where a required workbook convention or source ID format has not yet been defined, do not invent one. Report the affected work as blocked.
+
+## 3. Integrate the research findings
+
+A physical source is the sheet, booklet or coil from which stamps originate, not the research material describing it.
+
+| Finding | Action |
+| --- | --- |
+| Previously undocumented physical source | Add a new physical-source record with a unique, immutable source ID. |
+| Information for an unpopulated field in an existing record | Populate the field. |
+| Information confirms existing data | Retain the existing data and supplement its provenance. |
+| Information conflicts with existing data | Retain the existing data unchanged and raise a GitHub issue as described in section 5. |
+| Information is absent or inconclusive | Do not guess or populate unsupported values. |
+| Research material omits an existing source | Do not delete the existing record. |
+
+Preserve existing source IDs. Do not create a duplicate physical-source record where the evidence relates to an existing source. If the identity of a source cannot be established, leave the uncertain finding unresolved.
+
+## 4. Record provenance
+
+Maintain the single free-text `Provenance` field of each physical-source record.
+
+- On initial creation of a source record, record the evidence reference ID in the form `Ref-nn`. There is no requirement to identify individual fields.
+- For subsequent field additions or amendments, record provenance in the form `<Ref-nn><Field>`, where `Field` identifies the affected field.
+- Where new evidence corroborates an existing record, supplement its provenance; identify the relevant field if the corroboration is specific to that field.
+- Preserve all previous provenance entries. Include page numbers or other evidence locators where necessary.
+
+## 5. Report conflicts
+
+Do not overwrite an existing field with conflicting research data. Raise an issue in the Open Machin GitHub repository containing:
+
+- The XLSX file path, physical source ID and affected field.
+- The current value and its recorded provenance.
+- The conflicting value and its evidence reference, including a page or other locator where available.
+- Any relevant uncertainty or explanation of the discrepancy.
+
+Check for an existing issue covering the same conflict before creating a new one; add new supporting evidence to that issue if appropriate. Continue integrating findings that are not affected by the conflict. Amend disputed data only after the conflict has been resolved and the correction authorised; record its provenance in accordance with section 4.
+
+## 6. Commit the changes
+
+- Check the updated XLSX files and reference register for compliance with the source-file, source-identity and provenance conventions.
+- Commit the updated XLSX files and `REFERENCES.md`, where changed, to Git.
+- Report the files changed, conflicts raised and any research findings deferred or unresolved.
+
+The repository is the authoritative location for the integrated research. StampCat consumes the consolidated physical-source data and does not reconcile conflicting historical evidence.
