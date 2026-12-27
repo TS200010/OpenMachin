@@ -10,8 +10,9 @@ This procedure governs the integration of new research material into the Open Ma
 
 ## 2. Identify the relevant XLSX files
 
+- Review the entire research input, including all pages, lists, tables, notices and footnotes. Extract all relevant evidenced facts about physical sources within the scope of Open Machin, regardless of when those sources were issued. Do not restrict extraction to new issues or to the month or year of publication of the research material.
 - Consult the current physical-source records in the repository before making changes.
-- Identify the relevant XLSX files according to the directory structure and file conventions in [Sources/README.md](Sources/README.md).
+- Identify all relevant XLSX files according to the directory structure and file conventions in [Sources/README.md](Sources/README.md). Use the first-issue year of the physical source when determining the sheet workbook, not the date of the publication describing it. A single publication may therefore update several workbooks covering different years and source categories.
 - Create a new XLSX file only where required for the new research and in accordance with the established conventions. Do not create empty workbooks.
 - Where a required workbook convention or source ID format has not yet been defined, do not invent one. Report the affected work as blocked.
 
