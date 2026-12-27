@@ -2,7 +2,7 @@
 
 Before conducting research or modifying physical-source data, read the root [README.md](README.md), the [physical source file conventions](Sources/README.md), and the applicable copyright and database-rights guidance and [copyright notices](copyright-notices.md).
 
-Follow the source hierarchy, XLSX conventions, source identity rules, provenance conventions and research workflow defined in `Sources/README.md`.
+Follow the source hierarchy, XLSX conventions, source identity rules and provenance conventions defined in `Sources/README.md`. When integrating research findings, follow the operational procedure in [Research.md](Research.md), including its evidence-reference, provenance and conflict-reporting rules.
 
 - Integrate new research into the current repository records; do not maintain an alternative authoritative dataset in conversation history or in StampCat.
 - Establish claims using evidence. Do not guess missing facts or present uncertain information as established.
