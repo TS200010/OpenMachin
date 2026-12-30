@@ -23,7 +23,30 @@ This procedure governs the integration of new research material into the Open Ma
 
 ## 3. Integrate the research findings
 
-A physical source is the sheet, booklet or coil from which stamps originate, not the research material describing it.
+A physical source is the production object or form from which stamps originate, not the research material describing it. Distinguish sheets, booklets, panes and coils when reconciling evidence. A booklet contains one or more panes; a sheet contains stamps and does not contain panes.
+
+### Source reconciliation
+
+Begin with the following minimum set of attributes for determining whether different research references describe the same physical source:
+
+| Source type | Primary matching attributes |
+| --- | --- |
+| Sheet | Stamp denomination, issue date, printing process (e.g. photogravure or lithography). |
+| Booklet | Booklet face value and issue date. |
+| Pane | Total face value of the pane and configuration of its stamps (denominations, quantities and relative positions). |
+| Coil | Issue date and configuration of its stamps (denominations and repeating sequence). |
+
+Compare values, printing processes and configurations exactly when known. Treat issue dates as approximate for matching purposes: different references may give slightly different dates for the same source, but dates years apart are not compatible for primary matching. No fixed date tolerance is prescribed. A date match for identification does not establish which reported date is correct. Do not use sheet configuration as a primary matching attribute. Printer identity may provide useful corroboration for sheets.
+
+1. Consult the current repository records for sources of the same type, currency and reign, including potentially relevant adjacent issue years where dates differ.
+2. Compare the primary matching attributes. If the evidence supports a unique, unambiguous match, associate the new evidence with the existing source ID and integrate the findings as described below.
+3. If more than one candidate remains, consult additional evidenced distinguishing attributes only as needed to establish identity.
+4. If no matching source exists, create a new record only when the evidence establishes that it is a distinct physical source.
+5. If the identity remains ambiguous, or evidence conflicts, raise a GitHub issue under section 5. Do not merge uncertain matches, create potentially duplicate records or assume missing attributes.
+
+These are initial reconciliation criteria, not a definition of source identity or an immutable composite key. Refine them only when actual research demonstrates that they are insufficient. Source reconciliation is distinct from identifying individual stamp varieties. This procedure does not prescribe a new workbook layout or DSL schema for panes; follow section 2 where conventions are not yet defined.
+
+### Integration actions
 
 | Finding | Action |
 | --- | --- |
@@ -31,6 +54,7 @@ A physical source is the sheet, booklet or coil from which stamps originate, not
 | Information for an unpopulated field in an existing record | Populate the field. |
 | Information confirms existing data | Retain the existing data and supplement its provenance. |
 | Information conflicts with existing data | Retain the existing data unchanged and raise a GitHub issue as described in section 5. |
+| Source identity is ambiguous or distinctness cannot be established | Leave the match unresolved and raise a GitHub issue as described in section 5. |
 | Information is absent or inconclusive | Do not guess or populate unsupported values. |
 | Research material omits an existing source | Do not delete the existing record. |
 
@@ -45,16 +69,25 @@ Maintain the single free-text `Provenance` field of each physical-source record.
 - Where new evidence corroborates an existing record, supplement its provenance; identify the relevant field if the corroboration is specific to that field.
 - Preserve all previous provenance entries. Include page numbers or other evidence locators where necessary.
 
-## 5. Report conflicts
+## 5. Report evidence conflicts and uncertain source matches
 
-Do not overwrite an existing field with conflicting research data. Raise an issue in the Open Machin GitHub repository containing:
+Raise a GitHub issue in the Open Machin repository whenever:
 
-- The XLSX file path, physical source ID and affected field.
-- The current value and its recorded provenance.
-- The conflicting value and its evidence reference, including a page or other locator where available.
-- Any relevant uncertainty or explanation of the discrepancy.
+- References give conflicting information about an apparently identical physical source.
+- A reference cannot be unambiguously associated with an existing physical source.
+- The available evidence is insufficient to determine whether two physical sources are distinct.
 
-Check for an existing issue covering the same conflict before creating a new one; add new supporting evidence to that issue if appropriate. Continue integrating findings that are not affected by the conflict. Amend disputed data only after the conflict has been resolved and the correction authorised; record its provenance in accordance with section 4.
+Include in the issue:
+
+- Source type, XLSX file path, physical source ID or candidate source IDs, and affected fields, where applicable.
+- The current recorded values and provenance, where applicable.
+- The conflicting or ambiguous information, including the relevant evidence reference IDs (`Ref-nn`) and page numbers or other locators where available.
+- The primary matching attributes and any additional evidence relevant to an uncertain source match.
+- Any proposed resolution, supporting evidence and remaining uncertainty. Do not propose a resolution as established fact unless supported by evidence.
+
+Check for an existing issue covering the same conflict or ambiguity before creating a new one; add new evidence to that issue if appropriate. Preserve the existing data unchanged where it is disputed, leave uncertain source matches unresolved, and continue integrating unaffected findings.
+
+Amend disputed data or reconcile uncertain sources only after the issue has been resolved and the change authorised. Preserve source IDs and provenance in accordance with section 4. Record the resolution in the issue, link the relevant commit if changes were required, and close the issue once resolved. The issue and its history provide a permanent record of the research decision.
 
 ## 6. Commit the changes
 
