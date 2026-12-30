@@ -35,6 +35,10 @@ The three top-level data categories are pre-decimal (LSD), decimal Queen Elizabe
 
 Directories and workbooks are created as needed. Do not create empty workbooks or placeholder data records.
 
+## XLSX column names
+
+The column names in physical-source XLSX workbooks must match the field names defined by the StampCat DSL exactly. Where a DSL field has aliases, use the shortest valid DSL name or alias for the column. Do not invent alternative names or use multiple columns for aliases of the same field. Consult the current StampCat DSL before defining column names.
+
 ## Physical source identity
 
 Each source record represents a uniquely identified physical production source (a sheet, booklet or coil), not a publication describing it. Its source ID is assigned once and is immutable.
