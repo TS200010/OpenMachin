@@ -4,8 +4,11 @@ This procedure governs the integration of new research material into the Open Ma
 
 ## 1. Register the research material
 
-- Check [references.md](references.md) to establish whether the material being reviewed already has a reference.
-- Reuse the existing reference where one exists. Otherwise, add an entry with a unique reference ID of the form `Ref-nn` (for example, `Ref-01`) and sufficient bibliographic or identifying information to locate the evidence.
+- The authoritative research reference register is [references.xlsx](references.xlsx), worksheet `References`. It contains one row per distinct research source, with columns for reference ID, publication or evidence, edition / issue / date, author / publisher and notes.
+- Before assigning a reference ID, consult the current workbook and establish whether the research source is already registered. Compare the identity of the publication, edition, issue or specimen, not just its filename or file format.
+- If the research source is already registered, reuse its existing `Ref-nn`. Do not create another reference for that source. Supplement the existing row with additional evidenced identifying information where useful.
+- If the research source is not registered, add a row with a unique reference ID of the form `Ref-nn` (for example, `Ref-01`) and sufficient bibliographic or identifying information to locate the evidence. Preserve existing reference IDs. If the identity of the source cannot be established, leave it unresolved rather than assigning a potentially duplicate reference.
+- Update `references.xlsx` as research proceeds, registering new evidence before using its ID in source-record provenance. Do not defer additions until the end of the research task. A reference entry does not indicate that the material is cleared for reuse.
 - Keep original research material, including publications, scans, PDFs and OCR extracts, outside the repository.
 
 ## 2. Identify the relevant XLSX files
@@ -54,7 +57,7 @@ Check for an existing issue covering the same conflict before creating a new one
 ## 6. Commit the changes
 
 - Check the updated XLSX files and reference register for compliance with the source-file, source-identity and provenance conventions.
-- Commit the updated XLSX files and `references.md`, where changed, to Git.
+- Commit the updated XLSX files and `references.xlsx`, where changed, to Git.
 - Report the files changed, conflicts raised and any research findings deferred or unresolved.
 
 The repository is the authoritative location for the integrated research. StampCat consumes the consolidated physical-source data and does not reconcile conflicting historical evidence.
