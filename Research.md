@@ -18,6 +18,7 @@ This procedure governs the integration of new research material into the Open Ma
 - Identify all relevant XLSX files according to the directory structure and file conventions in [Sources/README.md](Sources/README.md). Use the first-issue year of the physical source when determining the sheet workbook, not the date of the publication describing it. A single publication may therefore update several workbooks covering different years and source categories.
 - Create a new XLSX file only where required for the new research and in accordance with the established conventions. Do not create empty workbooks.
 - Use the exact StampCat DSL field names as physical-source XLSX column names. Where aliases exist, use the shortest valid DSL name or alias. Consult the current DSL; do not invent column names.
+- Enter field values in the formats and using the permitted values defined by the current StampCat DSL. Do not invent values or alternative formats.
 - Where a required workbook convention or source ID format has not yet been defined, do not invent one. Report the affected work as blocked.
 
 ## 3. Integrate the research findings
